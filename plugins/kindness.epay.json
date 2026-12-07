@@ -13,6 +13,33 @@
   "order": 12,
   "versions": [
     {
+      "version": "1.0.5",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "hosts": [
+        "epay.ysu.edu.cn"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "i18n",
+        "storage",
+        "provider",
+        "session",
+        "query"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.5.zip",
+      "sha256": "3b15e29d8e315e12e0f8604e4d2bb522afff9e1a3ad88d7e9269e6145a6deb5c",
+      "size": 28752,
+      "publishedAt": "2026-12-07T06:21:56Z",
+      "changelog": "修复缴费会话失效后残留的结果与提醒，校验票据跳转，并保留通知偏好。",
+      "sourceRef": "61406cd2fdec44c2992bdb8489a604521dbf7aa5"
+    },
+    {
       "version": "1.0.4",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.8",
