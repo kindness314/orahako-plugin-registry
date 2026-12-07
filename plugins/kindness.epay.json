@@ -33,11 +33,11 @@
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.5.zip",
-      "sha256": "3b15e29d8e315e12e0f8604e4d2bb522afff9e1a3ad88d7e9269e6145a6deb5c",
-      "size": 28752,
-      "publishedAt": "2026-12-07T06:21:56Z",
-      "changelog": "修复缴费会话失效后残留的结果与提醒，校验票据跳转，并保留通知偏好。",
-      "sourceRef": "61406cd2fdec44c2992bdb8489a604521dbf7aa5"
+      "sha256": "e294add7585b222b42ee410df7cc2c3b8d439882bc98dd0f9b08cac545b5f900",
+      "size": 29635,
+      "publishedAt": "2026-12-07T16:59:30Z",
+      "changelog": "采用教务 SDK 的活跃会话查询与 CAS 助手，保留票据和缓存保护。",
+      "sourceRef": "7d39fdc3556ec98eb6caa6b76d5c059d38f3b344"
     },
     {
       "version": "1.0.4",

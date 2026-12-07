@@ -32,11 +32,11 @@
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.ecard/1.0.6.zip",
-      "sha256": "9ed97470290c7ac9b089ace2752933edac85f59799cc327db8d24569dfa52bb3",
-      "size": 62271,
-      "publishedAt": "2026-12-07T06:21:52Z",
-      "changelog": "保留校园卡面和按需档案读取，修复会话过期或切换账号后的旧余额和票据传递。",
-      "sourceRef": "61406cd2fdec44c2992bdb8489a604521dbf7aa5"
+      "sha256": "f6e3ec4b7db482b122ee78ed60597b06f5a0f439b0d1a31801ddc04a4720c235",
+      "size": 63043,
+      "publishedAt": "2026-12-07T16:59:26Z",
+      "changelog": "采用教务 SDK 的活跃会话查询与 CAS 助手，保留票据和缓存保护。",
+      "sourceRef": "7d39fdc3556ec98eb6caa6b76d5c059d38f3b344"
     },
     {
       "version": "1.0.5",
